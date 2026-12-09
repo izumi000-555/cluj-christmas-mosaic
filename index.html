@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cluj in 3 colors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cluj in 3 colors</h1>
+
+  <!-- Shows how many photos loaded -->
+  <p id="status">Loading photos...</p>
+
+  <!-- Photos that could not be loaded (wrong name, missing file) -->
+  <ul id="errors"></ul>
+
+  <!-- One section per color. The code fills them. -->
+  <h2 class="red-title">Red</h2>
+  <div id="gallery-red" class="gallery"></div>
+
+  <h2 class="yellow-title">Yellow</h2>
+  <div id="gallery-yellow" class="gallery"></div>
+
+  <h2 class="green-title">Green</h2>
+  <div id="gallery-green" class="gallery"></div>
+
+  <h2>Places</h2>
+  <div id="gallery-places" class="gallery"></div>
+
+  <h2>Christmas Mosaic</h2>
+  <canvas id="mosaic" width="600" height="720"></canvas>
+  
+  <!-- The script is at the end, so all the elements above already exist -->
+  <script src="script.js"></script>
+</body>
+</html>

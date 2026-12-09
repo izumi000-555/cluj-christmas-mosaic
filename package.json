@@ -1,0 +1,12 @@
+{
+  "name": "cluj-in-3-colors",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cluj in 3 colors – intern project",
+  "scripts": {
+    "resize": "node resize-photos.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  }
+}
