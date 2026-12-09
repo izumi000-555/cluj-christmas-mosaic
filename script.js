@@ -121,10 +121,46 @@ async function loadAllPhotos() {
 }
 
 
+function drawTree(ctx) {
+  // 白い背景
+  ctx.fillStyle = "white";
+  ctx.fillRect(0, 0, 300, 360);
+
+  // 緑のクリスマスツリー
+  ctx.fillStyle = "green";
+  ctx.beginPath();
+  ctx.moveTo(150, 40);
+  ctx.lineTo(260, 290);
+  ctx.lineTo(40, 290);
+  ctx.closePath();
+  ctx.fill();
+
+  // ツリーの上の黄色い飾り
+  ctx.fillStyle = "gold";
+  ctx.beginPath();
+  ctx.arc(150, 40, 18, 0, Math.PI * 2);
+  ctx.fill();
+
+  
+}
+
 // ---------- 7. Start ----------
 
 loadAllPhotos().then((photos) => {
   console.log("Ready:", photos);
+
+
+  loadAllPhotos().then((photos) => {
+    console.log("Ready:", photos);
+
+    ctx.save();
+    ctx.scale(2, 2);
+
+    drawTree(ctx);
+
+    ctx.restore();
+  });
+
 
   // From here on, your project starts!
   // Mosaic:          draw the target tree, then use the photos as tiles.
