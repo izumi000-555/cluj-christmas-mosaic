@@ -122,11 +122,11 @@ async function loadAllPhotos() {
 
 
 function drawTree(ctx) {
-  // 白い背景
+  // White background
   ctx.fillStyle = "white";
   ctx.fillRect(0, 0, 300, 360);
 
-  // 緑のクリスマスツリー
+  // Green Christmas tree
   ctx.fillStyle = "green";
   ctx.beginPath();
   ctx.moveTo(150, 40);
@@ -135,13 +135,47 @@ function drawTree(ctx) {
   ctx.closePath();
   ctx.fill();
 
-  // ツリーの上の黄色い飾り
+  // The yellow ornament on the tree
   ctx.fillStyle = "gold";
   ctx.beginPath();
   ctx.arc(150, 40, 18, 0, Math.PI * 2);
   ctx.fill();
 
-  
+
+  // Red ornaments
+  ctx.fillStyle = "red";
+
+  ctx.beginPath();
+  ctx.arc(150, 120, 9, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(120, 175, 9, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(180, 175, 9, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(100, 245, 9, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(200, 245, 9, 0, Math.PI * 2);
+  ctx.fill();
+
+
+  // Red gift
+  ctx.fillStyle = "red";
+  ctx.fillRect(110, 300, 80, 45);
+
+  // Yellow ribbon
+  ctx.fillStyle = "gold";
+  ctx.fillRect(145, 300, 10, 45);
+  ctx.fillRect(110, 316, 80, 10);
+
+
 }
 
 // ---------- 7. Start ----------
